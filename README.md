@@ -2,10 +2,10 @@
 
 I'm a passionate developer and tech enthusiast from the Philippines. I love building custom software solutions, experimenting with Linux, and exploring creative ways to automate tasks.  
 
-- 💻 **Primary stack:** Python, Flask, React, Laravel, MongoDB, SQLite  
+- 💻 **Primary stack:** Python, Flask, React, Laravel, MongoDB, MYSQL
 - 🛠 **Specialties:** Custom OS development, Task Management Systems, Data Logging, Automation scripts  
 - 🐧 **Linux Enthusiast:** Experienced with Debian, currently exploring Arch Linux  
-- 🍺 **Fun fact:** My go-to drink is a mix of 500 ml 7% beer with 300 ml Sprite—perfect balance!  
+- 🍺 **Fun fact:** My go-to drink is a mix of 500 ml 7% beer with 300 ml Sprite—perfect balance and Soju!  
 
 ---
 
