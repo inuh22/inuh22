@@ -54,8 +54,8 @@ A Python-based offline command generator that converts natural language input in
 
 ## Contact Me
 
-- 📫 Email: [your-email@example.com]  
-- 🌐 Portfolio: [your-portfolio-link]  
+- 📫 Email: johnjuni411@gmail.com  
+- 🌐 Portfolio: inuh.fyi  
 - 💬 Always open to collaboration or tech discussions!  
 
 ---
