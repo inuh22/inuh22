@@ -23,5 +23,5 @@ Full-stack developer and systems engineer focused on custom Linux distributions,
 
 ## Contact
 
-* **Email:** johnjuni411@gmail.com
+* **Email:** john.juni.careers@gmail.com
 * **Web:** [inuh.fyi](https://inuh.fyi)
